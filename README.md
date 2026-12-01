@@ -1,15 +1,3 @@
----
-title: Telco Customer Churn Intelligence Dashboard
-emoji: 📊
-colorFrom: blue
-colorTo: indigo
-sdk: streamlit
-sdk_version: 1.39.0
-app_file: app.py
-pinned: false
-license: mit
----
-
 <p align="center">
   <img src="https://img.shields.io/badge/Language-Python%203.10+-3776AB?logo=python&logoColor=white" alt="Python">
   <img src="https://img.shields.io/badge/ML%20Core-XGBoost-EB5424" alt="XGBoost">
